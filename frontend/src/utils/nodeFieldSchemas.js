@@ -1,3 +1,7 @@
+// Field definitions for each workflow node's settings panel.
+// The Groq model options below must be models Groq currently hosts.
+// Check https://console.groq.com/docs/models if a model stops working.
+
 export const NODE_FIELD_SCHEMAS = {
   webhookTrigger: [
     {
@@ -19,9 +23,9 @@ export const NODE_FIELD_SCHEMAS = {
       label: "Model",
       inputType: "select",
       options: [
-        "llama-3.3-70b-versatile",
-        "llama-3.1-8b-instant",
-        "mixtral-8x7b-32768",
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b",
+        "qwen/qwen3.6-27b",
       ],
     },
   ],

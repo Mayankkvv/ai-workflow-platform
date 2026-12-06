@@ -19,7 +19,7 @@ export const WORKFLOW_TEMPLATES = [
         data: {
           prompt:
             "Analyze this resume and extract key skills, years of experience, and give a 1-10 fit score for a software engineering role.\n\nResume: {{input.payload.resumeText}}",
-          model: "llama-3.3-70b-versatile",
+          model: "openai/gpt-oss-120b",
         },
       },
       {
@@ -57,7 +57,7 @@ export const WORKFLOW_TEMPLATES = [
         data: {
           prompt:
             "Summarize this email in 2-3 sentences and list any action items.\n\nEmail: {{input.payload.emailBody}}",
-          model: "llama-3.3-70b-versatile",
+          model: "openai/gpt-oss-120b",
         },
       },
       {
@@ -96,7 +96,7 @@ export const WORKFLOW_TEMPLATES = [
         data: {
           prompt:
             'A customer submitted this support request: "{{input.payload.message}}"\nCustomer email: {{input.payload.email}}\n\nClassify this into one of: "urgent", "billing", "general", "spam".\nThen write a one-sentence internal summary.\nRespond as:\nCategory: <category>\nSummary: <summary>',
-          model: "llama-3.3-70b-versatile",
+          model: "openai/gpt-oss-120b",
         },
       },
       {
@@ -138,7 +138,7 @@ export const WORKFLOW_TEMPLATES = [
         data: {
           prompt:
             "Score this sales lead from 1-10 based on budget, urgency, and fit. Explain why in one sentence.\n\nName: {{input.payload.name}}\nCompany: {{input.payload.company}}\nMessage: {{input.payload.message}}",
-          model: "llama-3.3-70b-versatile",
+          model: "openai/gpt-oss-120b",
         },
       },
       {
@@ -180,7 +180,7 @@ export const WORKFLOW_TEMPLATES = [
         data: {
           prompt:
             "Summarize this pull request in 2-3 sentences for a reviewer, highlighting the key change and any risk areas.\n\nPR Title: {{input.payload.prTitle}}\nDescription: {{input.payload.prDescription}}",
-          model: "llama-3.3-70b-versatile",
+          model: "openai/gpt-oss-120b",
         },
       },
       {
